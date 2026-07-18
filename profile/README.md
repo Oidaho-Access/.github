@@ -6,7 +6,7 @@
     <img src="https://img.shields.io/badge/Remnawave-Proxy_Core-1E1E1E?style=for-the-badge&logo=github" alt="Remnawave">
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/chen3feng/FlClash" target="_blank">
+  <a href="https://github.com/pluralplay/FlClashX" target="_blank">
     <img src="https://img.shields.io/badge/FlClashX-Client-0082CB?style=for-the-badge&logo=github" alt="FlClashX">
   </a>
 </div>
