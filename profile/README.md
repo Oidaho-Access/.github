@@ -13,32 +13,32 @@
 
 ---
 
-## 📖 О проекте
+## 📖 About
 
-Добро пожаловать в **Kyreth | Proxy Cluster**. 
+Welcome to **Kyreth | Proxy Cluster**. 
 
-Данная организация представляет собой централизованное собрание публичных и приватных репозиториев. Всё, что вы видите здесь — это набор инструментов, конфигураций и скриптов, созданных исключительно для поддержки, управления и развития внутренней инфраструктуры **Kyreth**. 
+This organization is a centralized collection of public and private repositories. Everything you see here is a set of tools, configurations, and scripts created exclusively to support, manage, and develop the internal infrastructure of **Kyreth**. 
 
-Здесь мы храним:
-* 🛠 Конфигурации и скрипты автоматизации прокси-кластера.
-* 📊 Внутреннюю документацию и схемы развертывания.
-* 🔧 Утилиты для мониторинга и обслуживания узлов.
+Here we store:
+* 🛠 Configurations and automation scripts for the proxy cluster.
+* 📊 Internal documentation and deployment diagrams.
+* 🔧 Utilities for node monitoring and maintenance.
 
 > [!NOTE]
-> Большинство приватных репозиториев закрыты от публичного доступа в целях безопасности. Публичные репозитории содержат общие инструменты и конфигурации, которые могут быть полезны сообществу.
+> Most private repositories are restricted from public access for security reasons. Public repositories contain general tools and configurations that may be useful to the community.
 
 ---
 
 <br>
 
 <div align="center">
-  <h3>🙏 Благодарности (Acknowledgments)</h3>
-  <p><i>Отдельная благодарность пользователям GitHub, чей труд и идеи помогли в создании и развитии инфраструктуры Kyreth:</i></p>
+  <h3>🙏 Acknowledgments</h3>
+  <p><i>Special thanks to the GitHub users whose work and ideas helped in building and developing the Kyreth infrastructure:</i></p>
   <table>
     <tr>
       <td align="center">
         <a href="https://github.com/davoyan">
-          <img src="https://avatars.githubusercontent.com/u/20373889?v=4" width="80px;" alt="username1"/>
+          <img src="https://avatars.githubusercontent.com/u/20373889?v=4" width="80px;" alt="Davoyan"/>
           <br/>
           <sub><b>@Davoyan</b></sub>
         </a>
@@ -46,7 +46,7 @@
       </td>
       <td align="center">
         <a href="https://github.com/legiz-ru">
-          <img src="https://avatars.githubusercontent.com/u/29365829?v=4" width="80px;" alt="username2"/>
+          <img src="https://avatars.githubusercontent.com/u/29365829?v=4" width="80px;" alt="legiz-ru"/>
           <br/>
           <sub><b>@legiz-ru</b></sub>
         </a>
@@ -59,5 +59,5 @@
 <br>
 
 <div align="center">
-  <sub>Сделано с 💙 командой <b>Kyreth</b></sub>
+  <sub>Made with 💙 by the <b>Kyreth</b> team</sub>
 </div>
