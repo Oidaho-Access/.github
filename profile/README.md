@@ -1,4 +1,4 @@
-# 🌐 Kyreth | Proxy Cluster
+# 🌐 Oidaho Access
 
 <div align="center">
   <h3>⚡ Powered By</h3>
@@ -15,7 +15,7 @@
 
 ## 📖 About
 
-Welcome to **Kyreth | Proxy Cluster**. 
+Welcome to **Oidaho Access**. 
 
 This organization is a centralized collection of public and private repositories. Everything you see here is a set of tools, configurations, and scripts created exclusively to support, manage, and develop the internal infrastructure of **Kyreth**. 
 
@@ -33,7 +33,7 @@ Here we store:
 
 <div align="center">
   <h3>🙏 Acknowledgments</h3>
-  <p><i>Special thanks to the GitHub users whose work and ideas helped in building and developing the Kyreth infrastructure:</i></p>
+  <p><i>Special thanks to the GitHub users whose work and ideas helped in building and developing the Oidaho Access infrastructure:</i></p>
   <table>
     <tr>
       <td align="center">
@@ -59,5 +59,5 @@ Here we store:
 <br>
 
 <div align="center">
-  <sub>Made with 💙 by the <b>Kyreth</b> team</sub>
+  <sub>Made with 💙 by the <b>Oidaho Access</b> team</sub>
 </div>
